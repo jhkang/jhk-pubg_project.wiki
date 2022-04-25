@@ -7,7 +7,7 @@ tournament_info
 ├── id
 └── createdAt
 
-tournament_match
+match_info
 ├── createdAt
 └── matchId
 
@@ -30,5 +30,5 @@ match_participant
 ```
 
 tournament_info 지금까지 진행된 전체 토너먼트에 대한 각 매치의 id와 생성 날짜<br/>
-tournament_match 해당 매치에 대한 각 경기의 id와 생성 날짜<br/>
+match_info 해당 매치에 대한 각 경기의 id와 생성 날짜<br/>
 match_participant 각 경기의 선수 정보
