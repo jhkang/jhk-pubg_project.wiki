@@ -1,6 +1,7 @@
 Welcome to the jhk-pubg_project wiki!
 
 ## Table Structure
+각 테이블 구조는 아래와 같다.
 ```
 tournament_info
 ├── id
@@ -27,3 +28,7 @@ match_participant
 ├── time_survived
 └── matchId
 ```
+
+tournament_info 지금까지 진행된 전체 토너먼트에 대한 각 매치의 id와 생성 날짜
+tournament_match 해당 매치에 대한 각 경기의 id와 생성 날짜
+match_participant 각 경기의 선수 정보
