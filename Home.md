@@ -8,10 +8,12 @@ tournament_info
 └── createdAt
 
 match_info
+├── tournamentId
 ├── createdAt
 └── matchId
 
 match_participant
+├── match_id
 ├── player_id
 ├── team_rank
 ├── dbnos
@@ -24,9 +26,13 @@ match_participant
 ├── kills
 ├── longest_kill
 ├── revives
-├── team_kills
-├── time_survived
-└── matchId
+├── ride_distance
+├── swim_distance
+├── vehicle_destroys
+├── walk_distance
+├── weapons_acquired
+├── round_point
+└── win
 ```
 
 tournament_info 지금까지 진행된 전체 토너먼트에 대한 각 매치의 id와 생성 날짜<br/>
